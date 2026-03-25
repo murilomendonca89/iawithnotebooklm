@@ -1,0 +1,2 @@
+# iawithnotebooklm
+Entrega de estudo
